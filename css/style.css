@@ -1,0 +1,48 @@
+/* * Elegant Football Academy - Style Sheet
+ * إعدادات الألوان الأساسية للمشروع (Best Practice)
+ */
+
+:root {
+    /* سحبت لك هذي الألوان بالملي من هوية الأكاديمية اللي أرسلتها */
+    --primary-color: #111E25; /* الكحلي الغامق الفخم */
+    --secondary-color: #F8A400; /* الأصفر أو الذهبي الرياضي */
+    --light-bg: #F4F4F4; /* لون خلفية مريح للعين */
+    --dark-text: #222222; /* لون النصوص الأساسية */
+    --white: #FFFFFF;
+}
+
+/* * تصفير الهوامش (Reset CSS) 
+ * عشان المتصفحات ما تحط مسافات من كيسها ونبدأ نصمم على نظافة
+ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* إعدادات الجسم الأساسية */
+body {
+    background-color: var(--white);
+    color: var(--dark-text);
+    /* بعدين بنربط خط عربي فخم زي Tajawal أو Cairo */
+    font-family: Arial, sans-serif; 
+}
+
+/* =========================================
+   تنسيق الشريط العلوي (Header)
+   ========================================= */
+header {
+    background-color: var(--primary-color); /* سحبنا اللون الكحلي الفخم */
+    padding: 15px 50px; /* عطينا مساحة تنفس حول الشعار */
+    display: flex; /* هذي الخاصية السحرية اللي ترص العناصر جنب بعض */
+    align-items: center; /* توسيط الشعار بالنص بالضبط */
+    justify-content: space-between; /* يدف الشعار يمين والقوائم يسار */
+    
+    /* لمسة السينيور: خط ذهبي خفيف تحت الهيدر يعطي فخامة */
+    border-bottom: 4px solid var(--secondary-color); 
+}
+
+/* تعديل بسيط على الشعار عشان ما يكون لاصق في الأطراف */
+header img {
+    border-radius: 5px; /* نكسر حواف الصورة البيضاء بشوية نعومة */
+}

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Elegant Football Academy - أكاديمية الكرة الراقية</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                    primary: "#FBBF24",
+                    "primary-dark": "#D97706",
+                    "background-light": "#F3F4F6",
+                    "background-dark": "#0F172A",
+                    "surface-light": "#FFFFFF",
+                    "surface-dark": "#1E293B",
+                    "text-light": "#1F2937",
+                    "text-dark": "#F8FAFC",
+                },
+                fontFamily: {
+                    display: ['"Cairo"', '"Tajawal"', 'sans-serif'],
+                    body: ['"Tajawal"', '"Cairo"', 'sans-serif'],
+                },
+                borderRadius: {
+                    DEFAULT: "0.5rem",
+                },
+            },
+        },
+    };
+</script>
+<style>
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #1e293b; }
+    ::-webkit-scrollbar-thumb { background: #fbbf24; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #d97706; }
+</style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark font-body transition-colors duration-300">
+
+<header class="fixed top-0 w-full z-50 bg-surface-light/95 dark:bg-surface-dark/95 backdrop-blur shadow-sm transition-colors duration-300 border-b border-gray-200 dark:border-gray-700">
+<div class="container mx-auto px-4 md:px-8 h-20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<img alt="Elegant Football Academy Logo" class="h-12 w-auto object-contain block dark:hidden" src="/EFA_Project/images/logo.PNG"/>
+<img alt="Elegant Football Academy Logo" class="h-12 w-auto object-contain hidden dark:block" src="/EFA_Project/images/logo.dark.PNG"/>
+<div class="hidden md:block">
+<h1 class="text-lg font-bold font-display leading-tight text-slate-900 dark:text-white">أكاديمية الكرة الراقية</h1>
+<p class="text-[10px] tracking-widest text-primary font-bold uppercase">Elegant Football Academy</p>
+</div>
+</div>
+<nav class="hidden lg:flex items-center gap-8">
+<a class="text-base font-medium hover:text-primary transition-colors" href="#">الرئيسية</a>
+<a class="text-base font-medium hover:text-primary transition-colors" href="#about">من نحن</a>
+<a class="text-base font-medium hover:text-primary transition-colors" href="#programs">برامجنا</a>
+<a class="text-base font-medium hover:text-primary transition-colors" href="#matches">المباريات</a>
+<a class="text-base font-medium hover:text-primary transition-colors" href="#contact">تواصل معنا</a>
+</nav>
+<div class="flex items-center gap-4">
+<button aria-label="Toggle Dark Mode" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-slate-700 transition-colors" onclick="document.documentElement.classList.toggle('dark')">
+<span class="material-icons-outlined text-xl text-gray-600 dark:text-gray-300">brightness_4</span>
+</button>
+<a class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 text-sm font-bold text-slate-900 bg-primary hover:bg-yellow-400 rounded-full transition-all shadow-lg hover:shadow-primary/20 transform hover:-translate-y-0.5" href="#">سجل معنا</a>
+<button class="lg:hidden p-2 text-gray-600 dark:text-gray-300">
+<span class="material-icons-outlined text-3xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+
+<section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Youth Football Training" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1511886929837-354d827aae26?q=80&w=1920&auto=format&fit=crop"/>
+<div class="absolute inset-0 bg-gradient-to-l from-background-dark/95 via-background-dark/80 to-background-dark/60 dark:from-background-dark dark:via-background-dark/90 dark:to-background-dark/70"></div>
+</div>
+<div class="container mx-auto px-4 relative z-10 flex flex-col items-start justify-center h-full">
+<div class="max-w-2xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 border border-primary/40 text-primary text-sm font-bold mb-6 animate-pulse">
+<span class="w-2 h-2 rounded-full bg-primary"></span>مستقبل الكرة يبدأ هنا
+</div>
+<h1 class="text-4xl md:text-6xl font-extrabold font-display text-white leading-tight mb-6">
+عمل احترافي لجيل <br/> <span class="text-primary">رياضي مختلف</span>
+</h1>
+<p class="text-lg md:text-xl text-gray-200 mb-8 leading-relaxed max-w-lg">
+نعد اللاعب مهارياً، بدنياً، وسلوكياً ليكون لاعباً متكاملاً في المستقبل. بيئة تدريبية بمعايير عالمية لتطوير المواهب الشابة.
+</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-slate-900 bg-primary hover:bg-yellow-400 rounded-lg transition-all shadow-xl hover:shadow-primary/30 transform hover:-translate-y-1" href="#">انضم للأكاديمية الآن<span class="material-icons-outlined mr-2 rtl:ml-2 rtl:mr-0">arrow_back</span></a>
+<a class="inline-flex items-center justify-center px-8 py-4 text-base font-bold text-white border-2 border-white/20 hover:bg-white/10 rounded-lg transition-all backdrop-blur-sm" href="#about">تعرف علينا أكثر</a>
+</div>
+</div>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-24 bg-gradient-to-t from-background-light dark:from-background-dark to-transparent z-10"></div>
+</section>
+
+<section class="py-12 bg-white dark:bg-surface-dark border-b border-gray-100 dark:border-gray-700">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center divide-x-0 md:divide-x divide-gray-200 dark:divide-gray-700 rtl:divide-x-reverse">
+<div class="p-4"><h3 class="text-4xl font-bold text-primary font-display mb-1">+500</h3><p class="text-gray-600 dark:text-gray-400 font-medium">لاعب ناشئ</p></div>
+<div class="p-4"><h3 class="text-4xl font-bold text-primary font-display mb-1">12</h3><p class="text-gray-600 dark:text-gray-400 font-medium">مدرب محترف</p></div>
+<div class="p-4"><h3 class="text-4xl font-bold text-primary font-display mb-1">5</h3><p class="text-gray-600 dark:text-gray-400 font-medium">فروع</p></div>
+<div class="p-4"><h3 class="text-4xl font-bold text-primary font-display mb-1">+50</h3><p class="text-gray-600 dark:text-gray-400 font-medium">بطولة</p></div>
+</div>
+</div>
+</section>
+
+<section class="py-20 bg-background-light dark:bg-background-dark" id="about">
+<div class="container mx-auto px-4">
+<div class="grid md:grid-cols-2 gap-8">
+<div class="group relative bg-white dark:bg-surface-dark p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 dark:border-gray-700 overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-150"></div>
+<div class="relative z-10">
+<div class="w-14 h-14 bg-primary/20 rounded-xl flex items-center justify-center text-primary mb-6"><span class="material-icons-outlined text-3xl">visibility</span></div>
+<h3 class="text-2xl font-bold font-display text-slate-900 dark:text-white mb-4">رؤيتنا</h3>
+<p class="text-gray-600 dark:text-gray-300 leading-relaxed">أن نكون الأكاديمية الرائدة في المنطقة في اكتشاف وصقل المواهب الكروية، وتخريج جيل رياضي يمثل الوطن في المحافل الدولية بأعلى مستويات الاحترافية.</p>
+</div>
+</div>
+<div class="group relative bg-white dark:bg-surface-dark p-8 rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 dark:border-gray-700 overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-blue-500/10 rounded-bl-full -mr-8 -mt-8 transition-transform group-hover:scale-150"></div>
+<div class="relative z-10">
+<div class="w-14 h-14 bg-blue-500/20 rounded-xl flex items-center justify-center text-blue-600 dark:text-blue-400 mb-6"><span class="material-icons-outlined text-3xl">rocket_launch</span></div>
+<h3 class="text-2xl font-bold font-display text-slate-900 dark:text-white mb-4">رسالتنا</h3>
+<p class="text-gray-600 dark:text-gray-300 leading-relaxed">توفير بيئة رياضية تربوية آمنة ومحفزة، تعتمد على أحدث الأساليب العلمية في التدريب، لغرس القيم الرياضية وتطوير المهارات الفنية والبدنية للاعبينا.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-20 bg-white dark:bg-surface-dark relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none">
+<svg height="100%" width="100%" xmlns="http://www.w3.org/2000/svg"><defs><pattern height="40" id="grid" patternUnits="userSpaceOnUse" width="40"><path d="M 40 0 L 0 0 0 40" fill="none" stroke="currentColor" stroke-width="1"></path></pattern></defs><rect fill="url(#grid)" height="100%" width="100%"></rect></svg>
+</div>
+<div class="container mx-auto px-4 relative z-10">
+<div class="text-center mb-16">
+<span class="text-primary font-bold tracking-wider uppercase text-sm">قيمنا الأساسية</span>
+<h2 class="text-3xl md:text-4xl font-bold font-display text-slate-900 dark:text-white mt-2">ما نؤمن به ونزرعه في لاعبينا</h2>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-5 gap-6">
+<div class="flex flex-col items-center text-center group"><div class="w-20 h-20 bg-background-light dark:bg-background-dark rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-slate-900 transition-colors duration-300 shadow-md"><span class="material-icons-outlined text-3xl text-gray-700 dark:text-gray-300 group-hover:text-slate-900">verified</span></div><h4 class="font-bold text-lg text-slate-900 dark:text-white">الإتقان</h4></div>
+<div class="flex flex-col items-center text-center group"><div class="w-20 h-20 bg-background-light dark:bg-background-dark rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-slate-900 transition-colors duration-300 shadow-md"><span class="material-icons-outlined text-3xl text-gray-700 dark:text-gray-300 group-hover:text-slate-900">volunteer_activism</span></div><h4 class="font-bold text-lg text-slate-900 dark:text-white">الإحسان</h4></div>
+<div class="flex flex-col items-center text-center group"><div class="w-20 h-20 bg-background-light dark:bg-background-dark rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-slate-900 transition-colors duration-300 shadow-md"><span class="material-icons-outlined text-3xl text-gray-700 dark:text-gray-300 group-hover:text-slate-900">groups</span></div><h4 class="font-bold text-lg text-slate-900 dark:text-white">المحبة</h4></div>
+<div class="flex flex-col items-center text-center group"><div class="w-20 h-20 bg-background-light dark:bg-background-dark rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-slate-900 transition-colors duration-300 shadow-md"><span class="material-icons-outlined text-3xl text-gray-700 dark:text-gray-300 group-hover:text-slate-900">emoji_events</span></div><h4 class="font-bold text-lg text-slate-900 dark:text-white">التحدي</h4></div>
+<div class="flex flex-col items-center text-center group"><div class="w-20 h-20 bg-background-light dark:bg-background-dark rounded-full flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-slate-900 transition-colors duration-300 shadow-md"><span class="material-icons-outlined text-3xl text-gray-700 dark:text-gray-300 group-hover:text-slate-900">hourglass_top</span></div><h4 class="font-bold text-lg text-slate-900 dark:text-white">الصبر</h4></div>
+</div>
+</div>
+</section>
+
+<section class="py-20 bg-background-light dark:bg-background-dark" id="programs">
+<div class="container mx-auto px-4">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12">
+<div>
+<span class="text-primary font-bold tracking-wider uppercase text-sm">خدماتنا</span>
+<h2 class="text-3xl md:text-4xl font-bold font-display text-slate-900 dark:text-white mt-2">برامج الأكاديمية</h2>
+</div>
+<div class="flex items-center gap-2 mt-4 md:mt-0 text-gray-500 text-sm font-bold">
+    <span class="material-icons-outlined animate-pulse">swipe</span>
+    اسحب لرؤية المزيد
+</div>
+</div>
+
+<div class="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory" style="scrollbar-width: thin;">
+
+<div class="min-w-[85vw] md:min-w-[45vw] lg:min-w-[22vw] flex-shrink-0 snap-center bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group">
+<div class="h-48 overflow-hidden relative"><img alt="Training" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.unsplash.com/photo-1510566337590-2fc1f21d0faa?q=80&w=800&auto=format&fit=crop"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div><h3 class="absolute bottom-4 right-4 text-xl font-bold text-white font-display">التدريب المنهجي</h3></div>
+<div class="p-5"><p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">تدريب منهجي و احترافي من خلال كادر تدريبي مؤهل.</p><a class="text-primary font-bold text-sm flex items-center hover:underline" href="#">التفاصيل<span class="material-icons-outlined text-xs mr-1 rtl:ml-1 rtl:mr-0">arrow_back_ios</span></a></div>
+</div>
+
+<div class="min-w-[85vw] md:min-w-[45vw] lg:min-w-[22vw] flex-shrink-0 snap-center bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group">
+<div class="h-48 overflow-hidden relative"><img alt="Scouting" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?q=80&w=800&auto=format&fit=crop"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div><h3 class="absolute bottom-4 right-4 text-xl font-bold text-white font-display">اكتشاف المواهب</h3></div>
+<div class="p-5"><p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">اكتشاف المواهب الرياضية في كرة القدم و تسويقها.</p><a class="text-primary font-bold text-sm flex items-center hover:underline" href="#">التفاصيل<span class="material-icons-outlined text-xs mr-1 rtl:ml-1 rtl:mr-0">arrow_back_ios</span></a></div>
+</div>
+
+<div class="min-w-[85vw] md:min-w-[45vw] lg:min-w-[22vw] flex-shrink-0 snap-center bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group">
+<div class="h-48 overflow-hidden relative"><img alt="Tournaments" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?q=80&w=800&auto=format&fit=crop"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div><h3 class="absolute bottom-4 right-4 text-xl font-bold text-white font-display">إقامة البطولات</h3></div>
+<div class="p-5"><p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">إقامة البطولات داخل الأكاديمية وخارجها على مستوى الأكاديميات.</p><a class="text-primary font-bold text-sm flex items-center hover:underline" href="#">التفاصيل<span class="material-icons-outlined text-xs mr-1 rtl:ml-1 rtl:mr-0">arrow_back_ios</span></a></div>
+</div>
+
+<div class="min-w-[85vw] md:min-w-[45vw] lg:min-w-[22vw] flex-shrink-0 snap-center bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group">
+<div class="h-48 overflow-hidden relative"><img alt="Camps" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?q=80&w=800&auto=format&fit=crop"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div><h3 class="absolute bottom-4 right-4 text-xl font-bold text-white font-display">إعداد المعسكرات</h3></div>
+<div class="p-5"><p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">إعداد معسكرات للاعبي الأكاديمية داخل المملكة وخارجها مما يساهم في تحفيزهم والبناء المتوازن لهم.</p><a class="text-primary font-bold text-sm flex items-center hover:underline" href="#">التفاصيل<span class="material-icons-outlined text-xs mr-1 rtl:ml-1 rtl:mr-0">arrow_back_ios</span></a></div>
+</div>
+
+<div class="min-w-[85vw] md:min-w-[45vw] lg:min-w-[22vw] flex-shrink-0 snap-center bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group">
+<div class="h-48 overflow-hidden relative"><img alt="Development" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?q=80&w=800&auto=format&fit=crop"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div><h3 class="absolute bottom-4 right-4 text-xl font-bold text-white font-display">البرامج التطويرية</h3></div>
+<div class="p-5"><p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">توفير دورات وبرامج متخصصة لتطوير اللاعبين رياضياً، نفسياً، وثقافياً لبناء شخصية احترافية مميزة.</p><a class="text-primary font-bold text-sm flex items-center hover:underline" href="#">التفاصيل<span class="material-icons-outlined text-xs mr-1 rtl:ml-1 rtl:mr-0">arrow_back_ios</span></a></div>
+</div>
+
+<div class="min-w-[85vw] md:min-w-[45vw] lg:min-w-[22vw] flex-shrink-0 snap-center bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group">
+<div class="h-48 overflow-hidden relative">
+<img alt="Partnerships" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.pexels.com/photos/3183197/pexels-photo-3183197.jpeg?auto=compress&cs=tinysrgb&w=800"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+<h3 class="absolute bottom-4 right-4 text-xl font-bold text-white font-display">الشراكات</h3>
+</div>
+<div class="p-5"><p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">عقد اتفاقيات تعاون مع مختلف الجهات الرياضية والاجتماعية المتخصصة لخدمة لاعبينا.</p><a class="text-primary font-bold text-sm flex items-center hover:underline" href="#">التفاصيل<span class="material-icons-outlined text-xs mr-1 rtl:ml-1 rtl:mr-0">arrow_back_ios</span></a></div>
+</div>
+
+<div class="min-w-[85vw] md:min-w-[45vw] lg:min-w-[22vw] flex-shrink-0 snap-center bg-white dark:bg-surface-dark rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 group">
+<div class="h-48 overflow-hidden relative"><img alt="Clubs" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?q=80&w=800&auto=format&fit=crop"/><div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div><h3 class="absolute bottom-4 right-4 text-xl font-bold text-white font-display">التواصل مع الأندية</h3></div>
+<div class="p-5"><p class="text-gray-600 dark:text-gray-400 text-sm mb-4 line-clamp-3">بناء جسور التواصل مع الأندية الرسمية وتنظيم زيارات متبادلة لتبادل الخبرات الكروية.</p><a class="text-primary font-bold text-sm flex items-center hover:underline" href="#">التفاصيل<span class="material-icons-outlined text-xs mr-1 rtl:ml-1 rtl:mr-0">arrow_back_ios</span></a></div>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer class="bg-background-dark text-white pt-16 pb-8 border-t border-slate-800" id="contact">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+<div>
+    <img alt="Elegant Football Academy" class="h-16 mb-6 object-contain" src="images/logo.dark.PNG"/>
+<p class="text-gray-400 text-sm leading-relaxed mb-6">أكاديمية الكرة الراقية، الوجهة الأولى لصناعة نجوم المستقبل. نعمل بشغف واحترافية لبناء جيل رياضي واعد.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-slate-900 transition-colors" href="#"><i class="material-icons-outlined text-sm">facebook</i></a>
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-slate-900 transition-colors" href="#"><i class="material-icons-outlined text-sm">camera_alt</i></a>
+<a class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center hover:bg-primary hover:text-slate-900 transition-colors" href="#"><i class="material-icons-outlined text-sm">alternate_email</i></a>
+</div>
+</div>
+<div>
+<h4 class="text-lg font-bold font-display mb-6 border-b border-primary/30 pb-2 inline-block text-white">روابط سريعة</h4>
+<ul class="space-y-3">
+<li><a class="text-gray-400 hover:text-primary transition-colors text-sm" href="#">الرئيسية</a></li>
+<li><a class="text-gray-400 hover:text-primary transition-colors text-sm" href="#about">من نحن</a></li>
+<li><a class="text-gray-400 hover:text-primary transition-colors text-sm" href="#programs">البرامج والخدمات</a></li>
+<li><a class="text-gray-400 hover:text-primary transition-colors text-sm" href="#">سياسة الخصوصية</a></li>
+<li><a class="text-gray-400 hover:text-primary transition-colors text-sm" href="#">الشروط والأحكام</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-bold font-display mb-6 border-b border-primary/30 pb-2 inline-block text-white">تواصل معنا</h4>
+<ul class="space-y-4">
+<li class="flex items-start gap-3 text-gray-400 text-sm"><span class="material-icons-outlined text-primary mt-1">location_on</span><span>الرياض، المملكة العربية السعودية<br/>حي الملقا، طريق الملك سلمان</span></li>
+<li class="flex items-center gap-3 text-gray-400 text-sm"><span class="material-icons-outlined text-primary">phone</span><span dir="ltr">+966 50 123 4567</span></li>
+<li class="flex items-center gap-3 text-gray-400 text-sm"><span class="material-icons-outlined text-primary">email</span><span>info@elegant-fa.com</span></li>
+</ul>
+</div>
+<div>
+<h4 class="text-lg font-bold font-display mb-6 border-b border-primary/30 pb-2 inline-block text-white">النشرة البريدية</h4>
+<p class="text-gray-400 text-sm mb-4">اشترك ليصلك كل جديد عن الأكاديمية والفعاليات القادمة.</p>
+<form class="flex flex-col gap-3">
+<input class="w-full px-4 py-2.5 bg-slate-800 border border-slate-700 rounded-lg text-sm text-white focus:outline-none focus:border-primary transition-colors" placeholder="البريد الإلكتروني" type="email"/>
+<button class="w-full py-2.5 bg-primary hover:bg-primary-dark text-slate-900 font-bold rounded-lg transition-colors text-sm" type="submit">اشتراك</button>
+</form>
+</div>
+</div>
+<div class="border-t border-slate-800 pt-8 text-center">
+<p class="text-gray-500 text-xs">© 2026 أكاديمية الكرة الراقية. جميع الحقوق محفوظة.</p>
+</div>
+</div>
+</footer>
+</body>
+</html>
